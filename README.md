@@ -1,5 +1,8 @@
 # EX-1-Part-Design
 
+# Name : PARSHITHKUMAR S
+# Reg: 212224080044
+
 # Aim:
 
 To create a 3D solid model of the given mechanical component using CAD (Part Design) software by applying basic sketching, extrusion (pad/boss), and cut (pocket) features.
